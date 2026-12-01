@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11152c"/><stop offset=".6" stop-color="#101a35"/><stop offset="1" stop-color="#291943"/></linearGradient>
+    <linearGradient id="btn" x2="1"><stop stop-color="#56d4ff"/><stop offset="1" stop-color="#9d79ff"/></linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1100" cy="180" r="310" fill="#4a55b6" opacity=".16"/>
+  <path d="M0 540 130 460l110 42 100-156 130 103 110-123 170 150 100-72 140 87 110-105 180 104v210H0z" fill="#101a31"/>
+  <path d="M0 598h1280v122H0z" fill="#0a1122" opacity=".75"/>
+  <g transform="translate(785 140)">
+    <rect width="350" height="450" rx="22" fill="#0c1222" stroke="#53628c" stroke-opacity=".5"/>
+    <path d="M28 0h294a28 28 0 0 1 28 28v50H0V28A28 28 0 0 1 28 0" fill="#151d34"/>
+    <circle cx="26" cy="38" r="6" fill="#ff637b"/><circle cx="48" cy="38" r="6" fill="#f2bc62"/><circle cx="70" cy="38" r="6" fill="#60dba0"/>
+    <path d="m265 36 15 9-15 9-15-9z" fill="#64c8ff"/>
+    <text x="175" y="125" fill="#8bbfe8" font-family="Segoe UI, sans-serif" font-size="13" text-anchor="middle" letter-spacing="3">WELCOME BACK</text>
+    <text x="175" y="162" fill="#f1f5ff" font-family="Segoe UI, sans-serif" font-size="29" font-weight="700" text-anchor="middle">NEXORA</text>
+    <text x="175" y="190" fill="#9ea9c2" font-family="Segoe UI, sans-serif" font-size="13" text-anchor="middle">اختر طريقة تسجيل الدخول</text>
+    <rect x="36" y="226" width="278" height="58" rx="10" fill="url(#btn)"/>
+    <text x="175" y="261" fill="#08101e" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" text-anchor="middle">متابعة باستخدام Microsoft</text>
+    <rect x="36" y="302" width="278" height="58" rx="10" fill="#171f35" stroke="#303b59"/>
+    <text x="175" y="338" fill="#dce5fa" font-family="Segoe UI, sans-serif" font-size="14" text-anchor="middle">اللعب دون اتصال</text>
+    <text x="175" y="397" fill="#7986a4" font-family="Segoe UI, sans-serif" font-size="11" text-anchor="middle">حساب Microsoft آمن · لا نحفظ كلمة المرور</text>
+  </g>
+  <g transform="translate(118 204)">
+    <path d="m150 0 128 74v148l-128 74-128-74V74z" fill="#0c152a" stroke="#5d78ca" stroke-width="3"/>
+    <path d="m150 26 104 60v120l-104 60-104-60V86z" fill="#182747" stroke="#3b9ae4" stroke-width="2"/>
+    <path d="M91 207V91h27l82 91V91h28v116h-27l-82-91v91z" fill="url(#btn)"/>
+    <text x="150" y="350" fill="#edf3ff" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700" text-anchor="middle">بوابتك إلى عالمك</text>
+    <text x="150" y="380" fill="#9ca9c3" font-family="Segoe UI, sans-serif" font-size="13" text-anchor="middle">معاينة تصميمية توضيحية</text>
+  </g>
+  <text x="1240" y="680" fill="#a5b4ce" font-family="Segoe UI, sans-serif" font-size="12" text-anchor="end">NEXORA · معاينة توضيحية وليست لقطة حقيقية</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="hero" x2="1" y2="1"><stop stop-color="#4978aa"/><stop offset=".55" stop-color="#253653"/><stop offset="1" stop-color="#18213a"/></linearGradient>
+    <linearGradient id="play" x2="1"><stop stop-color="#55d5ff"/><stop offset="1" stop-color="#9b7aff"/></linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#0b1020"/>
+  <rect width="95" height="720" fill="#080c17"/>
+  <path d="m46 31 18 11-18 11-18-11z" fill="#64cfff"/>
+  <rect x="28" y="102" width="36" height="34" rx="9" fill="#1e3152" stroke="#55c8ff"/>
+  <g fill="#323c56"><rect x="32" y="164" width="28" height="28" rx="6"/><rect x="32" y="208" width="28" height="28" rx="6"/><rect x="32" y="252" width="28" height="28" rx="6"/></g>
+  <rect x="96" width="1184" height="66" fill="#101629"/>
+  <circle cx="122" cy="33" r="6" fill="#fd647c"/><circle cx="143" cy="33" r="6" fill="#efb95f"/><circle cx="164" cy="33" r="6" fill="#55d698"/>
+  <text x="1228" y="41" fill="#d5def2" font-family="Segoe UI,sans-serif" font-size="15" text-anchor="end">المكتبة / ملفات اللعب</text>
+  <text x="1165" y="119" fill="#8bbfe8" font-family="Segoe UI,sans-serif" font-size="13" text-anchor="end">مساحة لعبك</text>
+  <text x="1165" y="160" fill="#f0f4ff" font-family="Segoe UI,sans-serif" font-size="32" font-weight="700" text-anchor="end">اختر مغامرتك التالية</text>
+  <text x="1165" y="188" fill="#8996b0" font-family="Segoe UI,sans-serif" font-size="13" text-anchor="end">إصداراتك وإعداداتك محفوظة بشكل منفصل</text>
+  <g transform="translate(142 224)">
+    <rect width="300" height="280" rx="15" fill="#141b2e" stroke="#4a72b0"/>
+    <rect x="1" y="1" width="298" height="170" rx="14" fill="url(#hero)"/>
+    <path d="m1 151 50-42 44 14 51-65 56 54 43-34 54 41v52H1z" fill="#15253e"/>
+    <text x="25" y="209" fill="#f1f5ff" font-family="Segoe UI,sans-serif" font-size="17" font-weight="700">رحلة النجوم</text>
+    <text x="25" y="235" fill="#94a1ba" font-family="Segoe UI,sans-serif" font-size="12">Minecraft 1.21.1 · Fabric</text>
+    <rect x="24" y="251" width="252" height="1" fill="#2c354d"/>
+    <text x="26" y="270" fill="#71caf5" font-family="Segoe UI,sans-serif" font-size="11">٤ مودات · ٤ GB RAM</text>
+  </g>
+  <g transform="translate(466 224)">
+    <rect width="300" height="280" rx="15" fill="#141b2e" stroke="#2b344b"/>
+    <rect x="1" y="1" width="298" height="170" rx="14" fill="#354a42"/>
+    <path d="m1 151 45-37 47 20 57-74 60 59 43-32 46 30v54H1z" fill="#1c2d2b"/>
+    <text x="25" y="209" fill="#f1f5ff" font-family="Segoe UI,sans-serif" font-size="17" font-weight="700">غابة هادئة</text>
+    <text x="25" y="235" fill="#94a1ba" font-family="Segoe UI,sans-serif" font-size="12">Minecraft 1.20.1 · Forge</text>
+    <rect x="24" y="251" width="252" height="1" fill="#2c354d"/>
+    <text x="26" y="270" fill="#71caf5" font-family="Segoe UI,sans-serif" font-size="11">١٢ موداً · ٦ GB RAM</text>
+  </g>
+  <g transform="translate(790 224)">
+    <rect width="300" height="280" rx="15" fill="#141b2e" stroke="#2b344b"/>
+    <rect x="1" y="1" width="298" height="170" rx="14" fill="#6d6154"/>
+    <path d="m1 151 49-41 55 18 53-64 61 46 37-30 43 31v60H1z" fill="#393746"/>
+    <text x="25" y="209" fill="#f1f5ff" font-family="Segoe UI,sans-serif" font-size="17" font-weight="700">عالم جديد</text>
+    <text x="25" y="235" fill="#94a1ba" font-family="Segoe UI,sans-serif" font-size="12">Minecraft 1.19.4 · Vanilla</text>
+    <rect x="24" y="251" width="252" height="1" fill="#2c354d"/>
+    <text x="26" y="270" fill="#71caf5" font-family="Segoe UI,sans-serif" font-size="11">بدون مودات · ٤ GB RAM</text>
+  </g>
+  <rect x="142" y="538" width="948" height="95" rx="14" fill="#141a2b" stroke="#2e3851"/>
+  <circle cx="198" cy="585" r="24" fill="#273451"/>
+  <text x="244" y="578" fill="#8592ad" font-family="Segoe UI,sans-serif" font-size="11">الملف المحدد</text>
+  <text x="244" y="602" fill="#eaf0ff" font-family="Segoe UI,sans-serif" font-size="15" font-weight="700">رحلة النجوم</text>
+  <rect x="853" y="558" width="210" height="53" rx="10" fill="url(#play)"/>
+  <text x="958" y="591" fill="#09101c" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700" text-anchor="middle">▶  تشغيل Minecraft</text>
+  <text x="1240" y="680" fill="#a5b4ce" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">NEXORA · معاينة توضيحية وليست لقطة حقيقية</text>
+</svg>

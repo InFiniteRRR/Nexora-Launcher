@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Nexora — اللانشر الوحيد الذي تحتاجه</title>
+  <meta name="description" content="لانشر Minecraft عربي حديث وسريع لإدارة الإصدارات والمودات والسكنات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="#top" aria-label="Nexora">
+        <img class="brand-mark" src="./assets/nexora.svg" alt="">
+        <span>NEXORA</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#features">المميزات</a>
+        <a href="#mods">المودات</a>
+        <a href="#updates">التحديثات</a>
+        <a href="#support">الدعم</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <h1>اللانشر الوحيد<br><strong>الذي ستحتاجه.</strong></h1>
+        <p>يقدّم Nexora أحدث المودات وإدارة أسهل للعبة، مع واجهة سريعة ومفتوحة ومنصة عربية مصممة خصيصاً لك.</p>
+        <div class="hero-actions">
+          <div class="download-select">
+            <a class="download-button platform-download" data-platform="windows" href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Minecraft_Launcher/Nexora-Launcher.1.1.0.beta.exe" download>
+              <span class="download-symbol">↓</span>
+              <span class="download-label">تحميل لـ Windows</span>
+            </a>
+            <button class="download-menu-button" type="button" aria-label="اختيار نظام التشغيل" aria-expanded="false" aria-controls="download-menu">⌄</button>
+            <div class="download-menu" id="download-menu" hidden>
+              <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Minecraft_Launcher/Nexora-Launcher.1.1.0.beta.exe" download="Nexora-Launcher.1.1.0.beta.exe"><span>Windows</span><small>EXE</small></a>
+              <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Minecraft_Launcher/nexora-macos-latest.zip" download="nexora-macos-latest.zip"><span>macOS</span><small>ZIP</small></a>
+              <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Minecraft_Launcher/nexora-ubuntu-latest.zip" download="nexora-ubuntu-latest.zip"><span>Linux</span><small>ZIP</small></a>
+            </div>
+          </div>
+          <a class="support-button" href="#support">
+            <span>◉</span>
+            الدعم
+          </a>
+          <a class="github-button" href="#updates">
+            <span>‹›</span>
+            التحديثات
+          </a>
+        </div>
+        <small class="download-note">النسخة التجريبية متاحة لـ Windows وmacOS وLinux</small>
+      </div>
+
+      <div class="hero-preview reveal">
+        <div class="preview-glow"></div>
+        <div class="launcher-window">
+          <aside class="launcher-sidebar">
+            <img class="app-logo" src="./assets/nexora.svg" alt="">
+            <strong>NEXORA</strong>
+            <div class="sidebar-menu">
+              <span class="active">▣ <b>المودات</b></span>
+              <span>◉ <b>السكنات</b></span>
+              <span>⌁ <b>الإعدادات</b></span>
+            </div>
+            <div class="sidebar-bottom">
+              <span>⚙ <b>الإعدادات الشخصية</b></span>
+            </div>
+          </aside>
+          <div class="launcher-main">
+            <div class="preview-header">
+              <button type="button" aria-label="رجوع">→</button>
+              <h2>المودات</h2>
+              <div class="search-box">⌕ بحث سريع</div>
+              <button type="button" aria-label="إغلاق">×</button>
+            </div>
+            <div class="mod-filter">
+              <button class="active" type="button">كل المودات</button>
+              <button type="button">الأداء</button>
+              <button type="button">المهارة</button>
+              <button type="button">المظهر</button>
+              <button type="button">أخرى</button>
+            </div>
+            <div class="mod-grid">
+              <article class="mod-card"><div class="mod-icon violet">▱</div><strong>Nexora Chat</strong><small>محادثة محسنة</small><i></i></article>
+              <article class="mod-card"><div class="mod-icon blue">◫</div><strong>Performance</strong><small>أداء أكثر سلاسة</small><i></i></article>
+              <article class="mod-card"><div class="mod-icon cyan">⌁</div><strong>HUD Builder</strong><small>واجهة قابلة للتخصيص</small><i></i></article>
+              <article class="mod-card"><div class="mod-icon coral">♡</div><strong>Skin Manager</strong><small>إدارة السكنات</small><i></i></article>
+              <article class="mod-card"><div class="mod-icon green">⚡</div><strong>Fast Render</strong><small>تحسين الرسم</small><i></i></article>
+              <article class="mod-card"><div class="mod-icon amber">◉</div><strong>Weather</strong><small>تأثيرات جوية</small><i></i></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-heading reveal">
+        <h2>واجهة أنيقة وسهلة</h2>
+        <p>صُممت Nexora لتجعل إدارة اللعبة سلسة، دون أن تضحي بالمظهر أو سهولة الاستخدام.</p>
+      </div>
+
+      <div class="screenshot-panel reveal">
+        <div class="screenshot-sidebar">
+          <img class="app-logo small" src="./assets/nexora.svg" alt="">
+          <strong>NEXORA</strong>
+        </div>
+        <div class="screenshot-main">
+          <div class="screenshot-top"><span>المكتبة</span><span>عالمي الرئيسي</span></div>
+          <div class="world-preview">
+            <div class="voxel-world">
+              <div class="voxel-sky"></div>
+              <div class="voxel-ground"></div>
+              <div class="voxel-house"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mods-section" id="mods">
+      <div class="section-heading reveal">
+        <p>أحدث المودات والأدوات</p>
+        <h2>قدّر أسلوب لعبك.</h2>
+      </div>
+      <div class="mods-list">
+        <article class="mod-feature reveal">
+          <div class="mod-art performance-art"><span>F</span><i></i><i></i></div>
+          <div><h3>أداء متقدم</h3><p>مودات محسنة للرسم واللعب للحصول على تجربة أسرع على أنظمة مختلفة.</p></div>
+        </article>
+        <article class="mod-feature reveal">
+          <div class="mod-art config-art"><span>◫</span><i></i><i></i></div>
+          <div><h3>إعداد موحد</h3><p>تحكم بكل المودات والإعدادات من مكان واحد واضح وبسيط.</p></div>
+        </article>
+        <article class="mod-feature reveal">
+          <div class="mod-art skin-art"><span>♟</span><i></i><i></i></div>
+          <div><h3>تخصيص شخصي</h3><p>إدارة السكنات والمظهر والمرفقات بسهولة وبدون تعقيد.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="updates" id="updates">
+      <div class="updates-copy reveal">
+        <p>الإصدار الحالي</p>
+        <h2>ابدأ استخدام Nexora اليوم.</h2>
+        <span>مجاني، سريع، وبدون اشتراكات.</span>
+      </div>
+      <div class="updates-actions reveal">
+        <div class="download-select">
+          <a class="download-button platform-download" data-platform="windows" href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Minecraft_Launcher/Nexora-Launcher.1.1.0.beta.exe" download>
+            <span class="download-symbol">↓</span>
+            <span class="download-label">تحميل لـ Windows</span>
+          </a>
+          <button class="download-menu-button" type="button" aria-label="اختيار نظام التشغيل" aria-expanded="false">⌄</button>
+          <div class="download-menu" hidden>
+            <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Minecraft_Launcher/Nexora-Launcher.1.1.0.beta.exe" download="Nexora-Launcher.1.1.0.beta.exe"><span>Windows</span><small>EXE</small></a>
+            <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Minecraft_Launcher/nexora-macos-latest.zip" download="nexora-macos-latest.zip"><span>macOS</span><small>ZIP</small></a>
+            <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Minecraft_Launcher/nexora-ubuntu-latest.zip" download="nexora-ubuntu-latest.zip"><span>Linux</span><small>ZIP</small></a>
+          </div>
+        </div>
+        <small>121.3 MiB · 1.1.0 beta.1</small>
+      </div>
+    </section>
+  </main>
+
+  <footer id="support">
+    <div class="footer-inner">
+      <a class="brand" href="#top"><img class="brand-mark" src="./assets/nexora.svg" alt=""><span>NEXORA</span></a>
+      <p>© 2026 Nexora Launcher</p>
+      <a href="#top">العودة للأعلى ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" hidden><i></i><div><strong></strong><span></span></div></div>
+  <script src="./script.js"></script>
+</body>
+</html>

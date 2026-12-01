@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#090e24"/><stop offset=".65" stop-color="#22214b"/><stop offset="1" stop-color="#7b4d80"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#d8eaff" stop-opacity=".85"/><stop offset="1" stop-color="#8ecaff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#283d67"/><stop offset="1" stop-color="#0b1429"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1190" cy="205" r="220" fill="url(#moon)"/>
+  <circle cx="1190" cy="205" r="57" fill="#d8eaff" fill-opacity=".72"/>
+  <g fill="#c7ddff" fill-opacity=".5">
+    <path d="M180 150h8v8h-8zM352 276h6v6h-6zM620 122h7v7h-7zM952 340h5v5h-5zM1395 335h8v8h-8zM790 238h5v5h-5zM105 390h6v6h-6zM1460 130h5v5h-5z"/>
+  </g>
+  <path d="M0 558 132 477l112 52 115-130 144 87 130-139 116 96 114-154 118 121 130-98 144 86 135-94 130 134v220H0z" fill="#202746"/>
+  <path d="M0 622 165 535l135 64 135-116 151 93 141-130 144 86 111-80 142 74 148-75 128 105v196H0z" fill="#151e38"/>
+  <path d="M0 644h160v92H0zM160 588h160v148H160zM320 636h160v100H320zM480 557h160v179H480zM640 631h160v105H640zM800 588h160v148H800zM960 640h160v96H960zM1120 574h160v162H1120zM1280 625h160v111H1280zM1440 590h160v146H1440z" fill="url(#water)"/>
+  <path d="M0 641h160v13H0zM160 585h160v13H160zM320 633h160v13H320zM480 554h160v13H480zM640 628h160v13H640zM800 585h160v13H800zM960 637h160v13H960zM1120 571h160v13H1120zM1280 622h160v13H1280zM1440 587h160v13H1440z" fill="#76b8ff" fill-opacity=".55"/>
+  <path d="M0 748h160v152H0zM160 748h160v152H160zM320 748h160v152H320zM480 748h160v152H480zM640 748h160v152H640zM800 748h160v152H800zM960 748h160v152H960zM1120 748h160v152H1120zM1280 748h160v152H1280zM1440 748h160v152H1440z" fill="#0b1224" fill-opacity=".8"/>
+  <path d="M0 748h160v8H0zM160 748h160v8H160zM320 748h160v8H320zM480 748h160v8H480zM640 748h160v8H640zM800 748h160v8H800zM960 748h160v8H960zM1120 748h160v8H1120zM1280 748h160v8H1280zM1440 748h160v8H1440z" fill="#27304c"/>
+  <rect width="1600" height="900" fill="#070b18" fill-opacity=".27"/>
+</svg>

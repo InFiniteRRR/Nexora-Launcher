@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="glow" x2="1" y2="1"><stop stop-color="#164b75"/><stop offset="1" stop-color="#452866"/></linearGradient>
+    <linearGradient id="bar"><stop stop-color="#5bd9ff"/><stop offset="1" stop-color="#a27cff"/></linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#080d1c"/>
+  <circle cx="630" cy="285" r="330" fill="url(#glow)" opacity=".34"/>
+  <rect x="130" y="90" width="1020" height="540" rx="20" fill="#10172a" stroke="#34415e" stroke-width="2"/>
+  <rect x="130" y="90" width="1020" height="62" rx="20" fill="#151d32"/>
+  <path d="M130 131h1020v21H130z" fill="#151d32"/>
+  <circle cx="162" cy="121" r="7" fill="#fd647c"/><circle cx="187" cy="121" r="7" fill="#efb95f"/><circle cx="212" cy="121" r="7" fill="#55d698"/>
+  <text x="1120" y="127" fill="#d2dcf2" font-family="Segoe UI,sans-serif" font-size="15" text-anchor="end">NEXORA · سجل التشغيل</text>
+  <text x="1050" y="216" fill="#8dcfff" font-family="Segoe UI,sans-serif" font-size="13" text-anchor="end">Minecraft 1.21.1 · Fabric</text>
+  <text x="1050" y="260" fill="#f1f5ff" font-family="Segoe UI,sans-serif" font-size="28" font-weight="700" text-anchor="end">يتم تجهيز عالمك</text>
+  <text x="1050" y="292" fill="#9daac3" font-family="Segoe UI,sans-serif" font-size="14" text-anchor="end">جارٍ التحقق من Java وتحميل ملفات اللعبة...</text>
+  <rect x="230" y="337" width="820" height="10" rx="5" fill="#26314a"/>
+  <rect x="230" y="337" width="655" height="10" rx="5" fill="url(#bar)"/>
+  <text x="230" y="375" fill="#80cfff" font-family="Segoe UI,sans-serif" font-size="12">80%</text>
+  <text x="1050" y="375" fill="#75829c" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">إعداد بيئة التشغيل</text>
+  <rect x="214" y="411" width="852" height="165" rx="12" fill="#090e1b" stroke="#27334d"/>
+  <text x="244" y="447" fill="#73d9a3" font-family="Consolas,monospace" font-size="13">✓ تم اختيار Java 21</text>
+  <text x="244" y="479" fill="#73d9a3" font-family="Consolas,monospace" font-size="13">✓ تم التحقق من ملفات الإصدار</text>
+  <text x="244" y="511" fill="#75cfff" font-family="Consolas,monospace" font-size="13">› جارٍ تحضير ملفات Fabric</text>
+  <text x="244" y="543" fill="#77849e" font-family="Consolas,monospace" font-size="13">› تشغيل Minecraft بعد اكتمال التجهيز</text>
+  <text x="1240" y="680" fill="#a5b4ce" font-family="Segoe UI,sans-serif" font-size="12" text-anchor="end">NEXORA · معاينة توضيحية وليست لقطة حقيقية</text>
+</svg>
