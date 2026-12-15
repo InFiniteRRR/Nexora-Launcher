@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexora Launcher — Lightweight Minecraft Launcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Left Brand -->
+  <a href="#home" class="brand-fixed">
+    <div class="brand-badge">N</div>
+    <span>Nexora</span>
+  </a>
+
+  <!-- Left Rail Navigation -->
+  <aside class="side-rail">
+    <div class="rail-track"></div>
+    <nav class="rail-nav" id="railNav">
+      <a href="#home" class="rail-link active" data-sec="home">
+        <span class="dot"></span>
+        <span class="num">01</span> Home
+      </a>
+      <a href="#screens" class="rail-link" data-sec="screens">
+        <span class="dot"></span>
+        <span class="num">02</span> Screens
+      </a>
+      <a href="#features" class="rail-link" data-sec="features">
+        <span class="dot"></span>
+        <span class="num">03</span> Features
+      </a>
+      <a href="#updates" class="rail-link" data-sec="updates">
+        <span class="dot"></span>
+        <span class="num">04</span> Updates
+      </a>
+      <a href="#questions" class="rail-link" data-sec="questions">
+        <span class="dot"></span>
+        <span class="num">05</span> Questions
+      </a>
+      <a href="#creator" class="rail-link" data-sec="creator">
+        <span class="dot"></span>
+        <span class="num">06</span> Creator
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Floating Download Button (Bottom Left) -->
+  <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Nexora_Launcher/nexora-launcher_0.1.0_x64-setup.exe" class="floating-download" id="floatingDownload">
+    <span>Download</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+  </a>
+
+  <main class="main-wrap">
+
+    <!-- 01. HOME -->
+    <section id="home" class="sec hero-sec">
+      <div class="hero-grid">
+        <div class="hero-left reveal">
+          <div class="release-pill">
+            <span class="status-dot"></span>
+            <strong>v0.1.0 is out</strong>
+            <span class="sep">Free for Windows</span>
+          </div>
+
+          <h1 class="hero-title">Liquid smooth.<br><span>Play Minecraft the best way.</span></h1>
+
+          <p class="hero-desc">
+            Mods, modpacks, resource packs and shaders in one click. Fabric &amp; Quilt built in, with Forge &amp; NeoForge (Beta) support.
+          </p>
+
+          <div class="hero-note">
+            Lightweight launcher built with Rust &amp; Tauri for fast startup and a clean, distraction-free experience.
+          </div>
+
+          <div id="download" class="hero-cta-row">
+            <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Nexora_Launcher/nexora-launcher_0.1.0_x64-setup.exe" class="btn-white-lg">
+              <span class="icon-circle">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </span>
+              <span class="btn-text">
+                <strong>Download</strong>
+                <small>for Windows, 64-bit Setup</small>
+              </span>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Free
+            </span>
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              No tracking
+            </span>
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              4 loaders
+            </span>
+          </div>
+        </div>
+
+        <!-- 3D Tilted Windows Showcase -->
+        <div class="hero-right reveal delay-1">
+          <div class="tilted-stage">
+            <div class="tilted-card card-back">
+              <img src="assets/discover.png" alt="Nexora Discover" />
+            </div>
+            <div class="tilted-card card-front">
+              <img src="assets/home.png" alt="Nexora Home" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. SCREENS -->
+    <section id="screens" class="sec">
+      <div class="sec-head reveal">
+        <h2>Screens</h2>
+        <p>Every screen, the way it looks on your PC</p>
+      </div>
+
+      <div class="screens-showcase reveal">
+        <div class="screen-frame-stack">
+          <div class="screen-window">
+            <img id="activeScreenImg" src="assets/home.png" alt="Nexora Launcher Screen" />
+          </div>
+        </div>
+
+        <div class="screen-tabs" id="screenTabs">
+          <button class="stab active" data-img="assets/home.png">Home</button>
+          <button class="stab" data-img="assets/discover.png">Discover</button>
+          <button class="stab" data-img="assets/library.png">Library</button>
+          <button class="stab" data-img="assets/skins.png">Skins</button>
+          <button class="stab" data-img="assets/screenshots.png">Screenshots</button>
+          <button class="stab" data-img="assets/settings.png">Settings</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. FEATURES -->
+    <section id="features" class="sec">
+      <div class="sec-head reveal">
+        <h2>Features</h2>
+        <p>Everything in one clean, lightweight window</p>
+      </div>
+
+      <!-- Architecture & Highlights Grid (No fake benchmarks) -->
+      <div class="arch-grid reveal">
+        <div class="arch-card highlight">
+          <div class="arch-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>Lightweight Rust Core</h3>
+          <p>Powered by Rust and Tauri using Windows WebView2, keeping the installer compact (~12 MB) and startup quick without bundling a full browser.</p>
+        </div>
+
+        <div class="arch-card">
+          <div class="arch-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          </div>
+          <h3>Modrinth Content Hub</h3>
+          <p>Browse and install mods, modpacks, shaders, resource packs, and datapacks directly into any instance in one click.</p>
+        </div>
+
+        <div class="arch-card">
+          <div class="arch-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Multi-Loader Ready</h3>
+          <p>Vanilla, Fabric, and Quilt are ready out of the box, alongside Forge and NeoForge (Beta) support for modded setups.</p>
+        </div>
+      </div>
+
+      <!-- Unified SVG Feature Chips -->
+      <div class="feat-chips reveal">
+        <div class="fchip">
+          <span class="ficon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </span>
+          One click, every mod
+        </div>
+        <div class="fchip">
+          <span class="ficon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+          </span>
+          Offline skins (built-in pack)
+        </div>
+        <div class="fchip">
+          <span class="ficon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+          </span>
+          Settings follow you
+        </div>
+        <div class="fchip">
+          <span class="ficon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </span>
+          Offline profiles
+        </div>
+        <div class="fchip">
+          <span class="ficon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </span>
+          Share .mrpack files
+        </div>
+        <div class="fchip">
+          <span class="ficon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/></svg>
+          </span>
+          Discord RPC built-in
+        </div>
+        <div class="fchip">
+          <span class="ficon">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+          </span>
+          6 custom themes
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. UPDATES -->
+    <section id="updates" class="sec">
+      <div class="sec-head reveal">
+        <h2>Updates</h2>
+        <p>What changed in each version</p>
+      </div>
+
+      <div class="updates-grid reveal">
+        <div class="update-main-card">
+          <div>
+            <span class="badge-dark">Latest</span>
+            <h3 class="ver-title">v0.1.0</h3>
+            <div class="ver-date">Initial Public Release</div>
+
+            <ul class="ver-notes">
+              <li>First official release of Nexora Launcher powered by Rust and Tauri for fast, lightweight performance.</li>
+              <li>Full Modrinth integration: search and install mods, modpacks, shaders, resource packs, and datapacks in one click.</li>
+              <li>Built-in support for Vanilla, Fabric, and Quilt, plus Forge and NeoForge (Beta).</li>
+              <li>Offline skin support via a built-in resource pack generated inside your instance (visible locally to you).</li>
+              <li>Discord Rich Presence integration and 6 dark/light theme presets.</li>
+            </ul>
+          </div>
+
+          <a href="https://github.com/InFiniteRRR/Nexora-Launcher/releases/download/Nexora_Launcher/nexora-launcher_0.1.0_x64-setup.exe" class="btn-dark-pill">
+            <span class="icon-circle-light">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </span>
+            <span>
+              <strong>Download</strong>
+              <small>for Windows, 64-bit Setup</small>
+            </span>
+          </a>
+        </div>
+
+        <div class="update-side-list">
+          <div class="side-ver-card">
+            <div class="sv-top"><strong>v0.1.0-rc2</strong><span>Pre-release</span></div>
+            <p>Added Discord Rich Presence support and refined the Settings theme switcher with 6 frame color presets.</p>
+          </div>
+          <div class="side-ver-card">
+            <div class="sv-top"><strong>v0.1.0-rc1</strong><span>Pre-release</span></div>
+            <p>Added .mrpack modpack import/export, shared options/servers sync across instances, and screenshot gallery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. QUESTIONS (2-Column Full Width Grid) -->
+    <section id="questions" class="sec">
+      <div class="sec-head reveal">
+        <h2>Questions</h2>
+        <p>The short answers</p>
+      </div>
+
+      <div class="faq-grid reveal">
+        <details class="faq-bar">
+          <summary>Windows says "Windows protected your PC"</summary>
+          <p>Nexora Launcher isn't code-signed yet, so Windows SmartScreen warns about new indie apps. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+        </details>
+        <details class="faq-bar">
+          <summary>Is it free?</summary>
+          <p>Yes. Completely free, no ads, no account registration required, and zero tracking.</p>
+        </details>
+        <details class="faq-bar">
+          <summary>Where does it install?</summary>
+          <p>All instances, mods, skins, and worlds are stored neatly inside your user AppData folder under <code>.nexora</code>.</p>
+        </details>
+        <details class="faq-bar">
+          <summary>Does it work with my mods?</summary>
+          <p>Yes: Fabric and Quilt are built in, alongside Forge and NeoForge (Beta), supporting mods, .mrpack modpacks, resource packs, and shaders.</p>
+        </details>
+        <details class="faq-bar">
+          <summary>How do offline skins work?</summary>
+          <p>Offline skins work through a small built-in resource pack (<code>nexora-skin.zip</code>) generated inside your instance, so you can see your custom skin locally in-game.</p>
+        </details>
+        <details class="faq-bar">
+          <summary>Does it support offline profiles?</summary>
+          <p>Yes. Nexora Launcher currently uses offline profiles so you can pick any username and launch right away.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 06. CREATOR -->
+    <section id="creator" class="sec">
+      <div class="sec-head reveal">
+        <h2>Creator</h2>
+        <p>Who makes Nexora Launcher</p>
+      </div>
+
+      <div class="creator-layout reveal">
+        <div class="creator-avatar-big">
+          <img src="assets/avatar.png" alt="VORTEX_55" />
+        </div>
+
+        <div class="creator-right-col">
+          <div class="creator-banner-box">
+            <div class="banner-glow"></div>
+          </div>
+
+          <div class="creator-info-card">
+            <div class="c-header">
+              <h3>VORTEX_55</h3>
+              <span class="c-handle">@vortex_895 • MC</span>
+            </div>
+            <p class="c-bio" dir="rtl">
+              اهلا وسهلا اسمي <strong>vortex</strong> — اذا بتحب ماينكرافت وأمور غيرها مثل سيرفري لماينكرافت واخبار ماينكرافت وفعاليات وبثوث مباشرة، يمكنك الدخول لسيرفري الديسكورد أو متابعة قناتي على اليوتيوب!
+            </p>
+          </div>
+
+          <div class="creator-social-row">
+            <a href="https://youtube.com/@vortexata?si=uncJltzS6EaOd8HP" target="_blank" rel="noopener" class="c-social-tile">
+              <span class="s-ico">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </span>
+              <span>YouTube</span>
+            </a>
+            <a href="https://discord.gg/nfneTxxVk" target="_blank" rel="noopener" class="c-social-tile">
+              <span class="s-ico">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </span>
+              <span>Discord</span>
+            </a>
+          </div>
+
+          <div class="creator-bottom-cards">
+            <div class="c-white-card">
+              <h4>Minecraft Server &amp; Community</h4>
+              <p>Join my Discord server for Minecraft events, live streams, server updates, and Nexora Launcher support.</p>
+            </div>
+            <div class="c-dark-card">
+              <p>Built from scratch with Rust, Tauri, and React. Connects directly to Modrinth for content with zero telemetry or tracking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Modrinth is a trademark of its owner; Nexora Launcher is not affiliated with Modrinth.</p>
+    <p class="footer-links">
+      <button type="button" class="link-btn" id="openLicensesBtn">Open-source licenses</button>
+    </p>
+  </footer>
+
+  <!-- Open-Source Licenses Modal -->
+  <div class="modal-backdrop" id="licensesModal" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-top">
+        <h3>Open-source licenses</h3>
+        <button type="button" class="modal-close" id="closeLicensesBtn" aria-label="Close">×</button>
+      </div>
+      <p class="modal-intro">Nexora Launcher is built with the following open-source libraries and fonts:</p>
+      <ul class="license-list">
+        <li><strong>Tauri &amp; Rust</strong> — MIT / Apache-2.0 License</li>
+        <li><strong>React</strong> — MIT License</li>
+        <li><strong>marked</strong> — Markdown parser and compiler (MIT License)</li>
+        <li><strong>DOMPurify</strong> — XSS sanitizer for HTML (Apache-2.0 / MPL-2.0 License)</li>
+        <li><strong>Lucide Icons</strong> — Open-source icon library (ISC License)</li>
+        <li><strong>skinview3d</strong> — Three.js Minecraft skin viewer (MIT License)</li>
+        <li><strong>Nunito Font</strong> — SIL Open Font License (OFL 1.1)</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
